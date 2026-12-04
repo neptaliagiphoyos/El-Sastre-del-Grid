@@ -849,7 +849,10 @@ ready().then(function(){relayout(true)});
   for(var i=0;i<radios.length;i++)radios[i].onchange=function(){store.set('grid-mus-t',cur());if(!a.paused)start()};
   vol.oninput=function(){a.volume=+vol.value;store.set('grid-mus-v',vol.value)};
   a.onpause=a.onplay=ui;
-  document.addEventListener('keydown',function(e){if(e.key==='Escape')pan.classList.remove('open')});
+  function cerrar(){if(pan.classList.contains('open')){pan.classList.remove('open');btn.setAttribute('aria-expanded','false')}}
+  document.addEventListener('keydown',function(e){if(/^(Escape|Arrow|Page|Home|End| )/.test(e.key)&&!pan.contains(e.target))cerrar()});
+  document.addEventListener('pointerdown',function(e){if(!pan.contains(e.target)&&!btn.contains(e.target))cerrar()},true);
+  document.addEventListener('wheel',function(e){if(!pan.contains(e.target))cerrar()},{passive:true,capture:true});
 })();
 </script>
 </body></html>
