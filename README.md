@@ -30,7 +30,7 @@ Enlaces: https://neptaliagiphoyos.github.io/El-Sastre-del-Grid/libros/
 
 ## Juego de plataformas 3D
 
-- `juegos/la-noche-de-los-techos.html`: «Damián: la noche de los techos» v2 (con el final que adelanta el Libro II), para celular y computadora.
+- `juegos/la-noche-de-los-techos.html`: «Damián: la noche de los techos» v3: prólogo del capítulo 1 en El Paraíso con Julián y el capítulo 5, «El tercer ladrillo», jugable en el cerro San Cosme (arrastrarse, deslizarse, rodar, frío que delata a Ximena); final que adelanta el Libro II. Para celular y computadora. La v2 quedó en `versiones/Damian_La_noche_de_los_techos_v2.html`.
 
 Enlace: https://neptaliagiphoyos.github.io/El-Sastre-del-Grid/juegos/la-noche-de-los-techos.html
 
